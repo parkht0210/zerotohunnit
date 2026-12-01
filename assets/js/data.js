@@ -12,8 +12,6 @@ window.SITE = {
   formEndpoint: "",
   email: "parkht0210@gmail.com",
 
-  // 히어로 아래 흐르는 문구 띠
-  marquee: ["노션 업무 시스템", "AI 업무 활용", "브랜딩", "창업 운영", "포트폴리오", "200회+ 강의", "10,000여 명 교육", "Notion 글로벌 앰버서더", "가능성에서 실행으로"],
 
   stats: [
     { num: "200", unit: "회+", label: "노션·AI·브랜딩 강의" },

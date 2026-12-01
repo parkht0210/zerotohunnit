@@ -56,7 +56,6 @@
     const one = items.map((t) => `<span class="marquee__item">${esc(t)}</span>`).join("");
     el.innerHTML = one + one;
   }
-  fillMarquee($("#marqueeTop"), window.SITE && SITE.marquee);
   fillMarquee($("#orgs"), window.ORGS);
 
   /* ---------- Image placeholders ---------- */
