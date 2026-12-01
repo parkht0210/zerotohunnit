@@ -452,3 +452,11 @@ body.is-modal-open { overflow: hidden; }
 .footer__signoff { text-align: center; margin-top: 48px; padding-top: 36px; border-top: 1px solid var(--line); color: #cfcfd4; font-size: 16px; line-height: 1.8; }
 .footer__signoff span { color: var(--lime); font-weight: 700; }
 .footer__copy { margin-top: 18px; }
+
+/* 히어로 통계 ↔ FOR YOU 사이 간격 줄이기 (기존 90px + 120px → 40px + 64px) */
+.hero { padding-bottom: 40px; }
+#about { padding-top: 64px; }
+@media (max-width: 720px) {
+  .hero { padding-bottom: 28px; }
+  #about { padding-top: 48px; }
+}
