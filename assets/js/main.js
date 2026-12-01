@@ -50,8 +50,14 @@
   }));
 
   /* ---------- Orgs ---------- */
-  const orgs = $("#orgs");
-  if (orgs && window.ORGS) orgs.innerHTML = ORGS.map((o) => `<span>${esc(o)}</span>`).join("");
+  /* ---------- Marquee (같은 목록을 두 번 이어 붙여 끊김 없이 흐르게) ---------- */
+  function fillMarquee(el, items) {
+    if (!el || !items || !items.length) return;
+    const one = items.map((t) => `<span class="marquee__item">${esc(t)}</span>`).join("");
+    el.innerHTML = one + one;
+  }
+  fillMarquee($("#marqueeTop"), window.SITE && SITE.marquee);
+  fillMarquee($("#orgs"), window.ORGS);
 
   /* ---------- Image placeholders ---------- */
   function loadPh(el) {
@@ -67,9 +73,10 @@
   const TYPE_LABEL = { system: "노션 업무 시스템", homepage: "회사 홈페이지", portfolio: "포트폴리오" };
   const casesEl = $("#cases");
   function renderCases(filter) {
-    const list = (window.CASES || []).filter((c) => filter === "all" || c.type === filter);
-    casesEl.innerHTML = list.map((c) => `
-      <article class="case">
+    const all = window.CASES || [];
+    const list = all.map((c, i) => ({ c, i })).filter(({ c }) => filter === "all" || c.type === filter);
+    casesEl.innerHTML = list.map(({ c, i }) => `
+      <article class="case" data-case="${i}" tabindex="0" role="button" aria-label="${esc(c.title)} 자세히 보기">
         <div class="ph" data-img="${esc(c.img || "")}"></div>
         <div class="case__body">
           <p class="case__type">${esc(TYPE_LABEL[c.type] || "")}</p>
@@ -77,9 +84,53 @@
           <p class="case__client">${esc(c.client)}</p>
           <p>${esc(c.desc)}</p>
           <ul class="chips">${(c.tags || []).map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+          ${c.qa && c.qa.length ? `<span class="case__more">자세히 보기 →</span>` : ""}
         </div>
-      </article>`).join("");
+      </article>`).join("") + `
+      <a href="#contact" class="case case--next">
+        <div><h4>다음 사례는<br />당신의 팀이 될 수 있어요</h4><span>프로젝트 문의하기 →</span></div>
+      </a>`;
     $$(".ph", casesEl).forEach(loadPh);
+  }
+
+  /* ---------- Case modal ---------- */
+  const modal = $("#caseModal");
+  let lastFocus = null;
+  function openCase(i) {
+    const c = (window.CASES || [])[i];
+    if (!c || !modal) return;
+    $("#caseModalCrumb").textContent = `${TYPE_LABEL[c.type] || ""} · ${c.client}`;
+    $("#caseModalType").textContent = TYPE_LABEL[c.type] || "";
+    $("#caseModalTitle").textContent = c.title;
+    $("#caseModalClient").textContent = c.client;
+    $("#caseModalQa").innerHTML = (c.qa || [{ q: "어떤 프로젝트인가요?", a: c.desc }])
+      .map((x, k) => `<details${k === 0 ? " open" : ""}><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join("");
+    $("#caseModalTags").innerHTML = (c.tags || []).map((t) => `<li>${esc(t)}</li>`).join("");
+    const img = $("#caseModalImg");
+    img.className = "ph"; img.style.backgroundImage = ""; img.dataset.img = c.img || "";
+    loadPh(img);
+    lastFocus = document.activeElement;
+    modal.hidden = false;
+    document.body.classList.add("is-modal-open");
+    $(".modal__close", modal).focus();
+  }
+  function closeCase() {
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.classList.remove("is-modal-open");
+    if (lastFocus) lastFocus.focus();
+  }
+  if (casesEl) casesEl.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-case]");
+    if (b) openCase(+b.dataset.case);
+  });
+  if (casesEl) casesEl.addEventListener("keydown", (e) => {
+    const b = e.target.closest("[data-case]");
+    if (b && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); openCase(+b.dataset.case); }
+  });
+  if (modal) {
+    $$("[data-close]", modal).forEach((el) => el.addEventListener("click", closeCase));
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeCase(); });
   }
   if (casesEl) renderCases("all");
 

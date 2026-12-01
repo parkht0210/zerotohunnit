@@ -64,6 +64,9 @@
       </div>
     </section>
 
+    <!-- ============ MARQUEE (문구는 assets/js/data.js 의 SITE.marquee 에서 수정) ============ -->
+    <div class="marquee marquee--lime" aria-hidden="true"><div class="marquee__track" id="marqueeTop"></div></div>
+
     <!-- ============ FOR YOU ============ -->
     <section class="section" id="about">
       <div class="container">
@@ -292,10 +295,10 @@
         <div class="process">
           <h3 class="process__title">진행 과정</h3>
           <ol class="process__list">
-            <li class="reveal"><span>STEP 1</span><strong>문제와 목표 정리</strong><p>대상, 현재 방식, 해결할 문제를 함께 확인합니다.</p></li>
-            <li class="reveal"><span>STEP 2</span><strong>맞는 구조 설계</strong><p>교육·시스템·콘텐츠 중 필요한 조합과 범위를 정합니다.</p></li>
-            <li class="reveal"><span>STEP 3</span><strong>직접 만들고 적용</strong><p>실무에 적용할 수 있는 결과물로 구체화합니다.</p></li>
-            <li class="reveal"><span>STEP 4</span><strong>사용하며 보완</strong><p>활용 과정의 피드백을 반영합니다. 후속 지원 범위는 협의해요.</p></li>
+            <li class="reveal"><span>STEP 1</span><strong>문제와 목표 정리</strong><p>대상, 현재 방식, 해결할 문제를 함께 확인합니다.</p><small class="process__note">아직 정리되지 않은 고민이어도 괜찮아요.</small></li>
+            <li class="reveal"><span>STEP 2</span><strong>맞는 구조 설계</strong><p>교육·시스템·콘텐츠 중 필요한 조합과 범위를 정합니다.</p><small class="process__note">범위가 정해진 뒤에 견적과 일정을 안내드려요.</small></li>
+            <li class="reveal"><span>STEP 3</span><strong>직접 만들고 적용</strong><p>실무에 적용할 수 있는 결과물로 구체화합니다.</p><small class="process__note">중간 시안을 보며 함께 방향을 맞춰요.</small></li>
+            <li class="reveal"><span>STEP 4</span><strong>사용하며 보완</strong><p>활용 과정의 피드백을 반영합니다. 후속 지원 범위는 협의해요.</p><small class="process__note">직접 수정할 수 있도록 사용 가이드를 함께 드려요.</small></li>
           </ol>
         </div>
       </div>
@@ -310,7 +313,8 @@
           <p class="sec-head__desc">2021년부터 대학·공공기관·기업 현장에서 쌓아온 기록입니다.</p>
         </div>
 
-        <div class="orgs" id="orgs" aria-label="주요 출강 기관"></div>
+        <p class="orgs__label">주요 출강 기관</p>
+        <div class="marquee marquee--line" aria-label="주요 출강 기관"><div class="marquee__track marquee__track--reverse" id="orgs"></div></div>
 
         <!-- 컨설팅 실적 -->
         <h3 class="sub-title">컨설팅 · 구축 사례</h3>
@@ -466,6 +470,16 @@
           <p class="sec-head__desc">아직 정리되지 않은 생각이어도 괜찮아요. 지금 필요한 변화를 들려주세요.</p>
         </div>
 
+        <div class="fit">
+          <p class="fit__title">이런 분들이라면, 편하게 연락 주세요</p>
+          <ul class="fit__list">
+            <li><strong>★ 결과물이 남는 교육을 찾는 기관</strong><span>듣고 끝나는 특강보다, 수강생 손에 산출물이 남는 실습형 교육이 필요한 곳</span></li>
+            <li><strong>★ 노션을 도입했지만 정착이 안 된 팀</strong><span>도구는 있는데 각자 다르게 쓰고 있어, 함께 쓰는 구조가 필요한 곳</span></li>
+            <li><strong>★ 직접 고칠 수 있는 홈페이지가 필요한 대표님</strong><span>외주 없이도 소식과 서비스를 바로 업데이트하고 싶은 1인 사업자·소상공인</span></li>
+            <li><strong>★ 경험을 한 페이지로 보여주고 싶은 분</strong><span>강의 제안, 채용 지원, 팀 소개에 쓸 포트폴리오가 필요한 개인과 팀</span></li>
+          </ul>
+        </div>
+
         <div class="contact">
           <aside class="contact__info">
             <div class="contact__card">
@@ -484,14 +498,14 @@
 
           <form class="form" id="contactForm" novalidate>
             <div class="form__row">
-              <label>이름 <em>*</em><input type="text" name="name" required placeholder="홍길동" /></label>
+              <label><span>이름 <em>*</em></span><input type="text" name="name" required placeholder="홍길동" /></label>
               <label>소속<input type="text" name="org" placeholder="기관 · 회사명" /></label>
             </div>
             <div class="form__row">
-              <label>이메일 <em>*</em><input type="email" name="email" required placeholder="you@example.com" /></label>
+              <label><span>이메일 <em>*</em></span><input type="email" name="email" required placeholder="you@example.com" /></label>
               <label>연락처<input type="tel" name="phone" placeholder="010-0000-0000" /></label>
             </div>
-            <label>문의 분야 <em>*</em>
+            <label><span>문의 분야 <em>*</em></span>
               <select name="category" required>
                 <option value="">선택해 주세요</option>
                 <optgroup label="강의 · 워크숍">
@@ -514,14 +528,15 @@
               <label>예상 인원 · 대상<input type="text" name="target" placeholder="예: 재직자 20명" /></label>
             </div>
             <label>예산 범위<input type="text" name="budget" placeholder="선택 사항" /></label>
-            <label>문의 내용 <em>*</em>
+            <label><span>문의 내용 <em>*</em></span>
               <textarea name="message" rows="5" required placeholder="현재의 어려움과 원하는 결과를 자유롭게 적어주세요."></textarea>
             </label>
             <label class="form__agree">
               <input type="checkbox" name="agree" required />
               <span>문의 회신을 위한 개인정보(이름, 소속, 이메일, 연락처) 수집·이용에 동의합니다. 수집된 정보는 상담 목적으로만 사용되며 상담 종료 후 파기됩니다.</span>
             </label>
-            <button type="submit" class="btn btn--lime btn--block">문의 보내기</button>
+            <button type="submit" class="btn btn--lime btn--block">문의 보내기 →</button>
+            <p class="form__hint">필수 항목만 적어도 충분해요. 작성은 2~3분이면 끝나요.</p>
             <p class="form__msg" id="formMsg" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -548,8 +563,31 @@
         <a href="https://www.instagram.com/justdoitclub.official/" target="_blank" rel="noopener">저스트두잇클럽 ↗</a>
       </div>
     </div>
+    <p class="footer__signoff">가능성에서 실행으로, 당신의 다음 단계를 함께 만듭니다.<br /><span>제로투헌잇 헌트 드림</span></p>
     <p class="footer__copy">© 2026 ZERO to HUNNIT. All rights reserved.</p>
   </footer>
+
+  <!-- 컨설팅 사례 상세 팝업 -->
+  <div class="modal" id="caseModal" hidden>
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="caseModalTitle">
+      <div class="modal__head">
+        <p class="modal__crumb" id="caseModalCrumb"></p>
+        <button class="modal__close" data-close aria-label="닫기">×</button>
+      </div>
+      <div class="modal__body">
+        <div class="modal__media"><div class="ph" id="caseModalImg"></div></div>
+        <div class="modal__content">
+          <p class="case__type" id="caseModalType"></p>
+          <h3 class="modal__title" id="caseModalTitle"></h3>
+          <p class="modal__client" id="caseModalClient"></p>
+          <div class="qa" id="caseModalQa"></div>
+          <ul class="chips" id="caseModalTags"></ul>
+          <a href="#contact" class="btn btn--lime btn--sm modal__cta" data-close>비슷한 프로젝트 문의하기 →</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <a href="#top" class="to-top" aria-label="맨 위로">↑</a>
 
