@@ -62,3 +62,8 @@ assets/
 ```
 
 카테고리 키: `notion` 노션 · `ai` AI · `branding` 브랜딩 · `startup` 창업 · `career` 커리어
+
+## 수정 후 반영이 안 보일 때
+
+`index.html` 하단·상단의 `style.css?v=20261201`, `data.js?v=20261201`, `main.js?v=20261201` 숫자를
+css/js를 고칠 때마다 오늘 날짜로 바꿔 주세요. 방문자 브라우저가 예전 파일을 쓰지 않고 새 파일을 불러옵니다.
