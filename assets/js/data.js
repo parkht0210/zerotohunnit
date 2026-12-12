@@ -14,7 +14,7 @@ window.SITE = {
 
 
   stats: [
-    { num: "230", unit: "회+", label: "노션·AI·브랜딩 강의" },
+    { num: "250", unit: "회+", label: "노션·AI·브랜딩 강의" },
     { num: "10,000", unit: "여 명", label: "누적 교육 참여" },
     { num: "50", unit: "여 명", label: "브랜딩 과정 지원" },
     { num: "2022", unit: "~", label: "Notion 글로벌 앰버서더" }
