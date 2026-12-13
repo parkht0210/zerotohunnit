@@ -9,7 +9,7 @@ window.SITE = {
   // 1) 비워두면: 메일 앱이 열리며 작성 내용이 자동으로 채워집니다(mailto).
   // 2) Formspree(https://formspree.io) 등 폼 서비스 주소를 넣으면: 페이지에서 바로 전송됩니다.
   //    예: "https://formspree.io/f/xxxxxxx"
-  formEndpoint: "",
+  formEndpoint: "https://hook.us2.make.com/4qm87xytxsewbdip2p98y96w2t4yomo9",
   email: "parkht0210@gmail.com",
 
 

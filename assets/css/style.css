@@ -471,3 +471,6 @@ body.is-modal-open { overflow: hidden; }
 .gallery[hidden], #galleryTitle[hidden] { display: none; }
 .svc-grid { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 760px) { .svc-grid { grid-template-columns: 1fr; } }
+
+/* 스팸 방지용 숨김 칸 */
+.hp { position: absolute !important; left: -9999px !important; width: 1px; height: 1px; overflow: hidden; }

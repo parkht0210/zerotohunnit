@@ -248,15 +248,29 @@
     const endpoint = (window.SITE && SITE.formEndpoint) || "";
 
     if (endpoint) {
+      // 스팸 방지: 사람에게는 보이지 않는 칸(website)이 채워져 있으면 조용히 무시
+      if (data.website) { form.reset(); msg.textContent = "문의가 접수되었어요."; msg.classList.add("is-ok"); return; }
+      const btn = $("button[type=submit]", form);
+      btn.disabled = true;
+      msg.textContent = "보내는 중이에요…";
+      // Make 웹훅으로 전송 → 노션 '문의 접수 DB'에 한 줄로 저장됨
+      const payload = new URLSearchParams({
+        name: data.name || "", org: data.org || "", email: data.email || "", phone: data.phone || "",
+        category: data.category || "", schedule: data.schedule || "", target: data.target || "",
+        budget: data.budget || "", message: data.message || "", agree: data.agree ? "true" : "false",
+        source: "홈페이지", page: location.href, submitted_at: new Date().toISOString()
+      });
       try {
-        const res = await fetch(endpoint, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
-        if (!res.ok) throw new Error();
+        // no-cors: 응답 내용은 읽지 않고 전송만 확인 (네트워크 오류일 때만 실패 처리)
+        await fetch(endpoint, { method: "POST", mode: "no-cors", body: payload });
         form.reset();
         msg.textContent = "문의가 접수되었어요. 2영업일 안에 회신드릴게요!";
         msg.classList.add("is-ok");
       } catch {
         msg.textContent = "전송에 실패했어요. 잠시 후 다시 시도하거나 이메일로 문의해 주세요.";
         msg.classList.add("is-err");
+      } finally {
+        btn.disabled = false;
       }
       return;
     }
