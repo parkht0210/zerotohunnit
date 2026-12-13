@@ -206,7 +206,7 @@
         <p class="txt">${esc(r.body)}</p>
         <div class="who"><div><b>${esc(r.role)} : ${esc(r.who)}</b>${esc(r.org)} · ${esc(r.course)} · ${esc(r.d)}</div><span class="tag">${esc((CAT[r.c] || {}).label || "")}</span></div>
       </article>`).join("");
-    if (revMore) { revMore.hidden = list.length <= 6; revMore.textContent = revN >= list.length ? "접기" : `후기 더보기 (${list.length - revN}개)`; }
+    if (revMore) { revMore.hidden = list.length <= 6; revMore.textContent = revN >= list.length ? "접기" : "후기 더보기"; }
   }
   if (reviewsEl) {
     renderReviews();
@@ -227,7 +227,7 @@
     const list = (window.LECTURES || []).filter((l) => histF === "all" || l.c.includes(histF));
     histEl.innerHTML = list.slice(0, histN).map((l) => `
       <li><time>${esc(l.d)}</time><div><strong>${esc(l.t)}</strong>${l.o ? `<small>${esc(l.o)}</small>` : ""}</div><span class="cats">${l.c.map((c) => `<i>${esc((CAT[c] || {}).label || c)}</i>`).join("")}</span></li>`).join("");
-    if (histMore) { histMore.hidden = list.length <= STEP; histMore.textContent = histN >= list.length ? "접기" : `더보기 (${list.length - histN}건)`; }
+    if (histMore) { histMore.hidden = list.length <= STEP; histMore.textContent = histN >= list.length ? "접기" : "더보기"; }
     const cnt = $("#histCount"); if (cnt) cnt.textContent = `${list.length}건`;
   }
   if (histEl) {
