@@ -5,15 +5,21 @@ GitHub Pages로 바로 올릴 수 있는 정적 사이트입니다. 빌드 과�
 ## 폴더 구조
 
 ```
-index.html            ← 페이지 본문 (섹션 문구 수정)
+index.html            ← 홈
+lecture.html          ← 강의 (카테고리 탭 · 강의 이력)
+consulting.html       ← 컨설팅 (서비스 · 진행 과정 · 구축 사례)
+about.html            ← 소개 (대표 · 경력 · 후기 · 인터뷰)
+contact.html          ← 문의하기 (문의 폼 → Make → 노션 '문의 접수 DB', FAQ)
 404.html              ← 없는 주소로 들어왔을 때 보이는 페이지
 .nojekyll             ← GitHub Pages가 파일을 그대로 쓰도록 하는 빈 파일
 assets/
-  css/style.css       ← 디자인 (색상은 맨 위 :root 에서 변경)
-  js/data.js          ← ★ 실적·통계·컨설팅 사례·문의 폼 설정 (자주 수정하는 파일)
-  js/main.js          ← 동작 스크립트 (수정할 일 거의 없음)
+  css/site.css        ← 디자인 (색상은 맨 위 :root 에서 변경 · 라임 + 라벤더)
+  js/data.js          ← ★ 실적·통계·강의 이력·구축 사례·후기·문의 폼 설정 (자주 수정하는 파일)
+  js/site.js          ← 동작 스크립트 (수정할 일 거의 없음)
   img/                ← 이미지 넣는 곳 (아래 목록 참고)
 ```
+
+> 예전 한 페이지 주소(`/#contact`, `/#lecture` 등)로 들어오면 새 페이지로 자동 이동해요.
 
 ## GitHub Pages 배포
 
@@ -31,12 +37,12 @@ assets/
 
 ## 이미지 넣기
 
-`assets/img/` 에 아래 파일명으로 넣으면 자동으로 표시됩니다. 없으면 빗금 박스에 파일명이 보여요.
+`assets/img/` 에 아래 파일명으로 넣으면 자동으로 표시됩니다. 사례 사진이 없으면 아이콘 카드로 보여요.
 
 | 파일명 | 용도 | 권장 비율 |
 | --- | --- | --- |
 | `profile.jpg` | 대표 프로필 사진 | 4:5 (세로) |
-| `lecture-01.jpg` ~ `lecture-04.jpg` | 강의 현장 사진 | 4:3 |
+| `lecture-01.jpg` ~ `lecture-04.jpg` | 강의 현장 사진 (사진 작업 때 강의 페이지에 추가 예정) | 4:3 |
 | `case-kidc.jpg`, `case-gcs.jpg`, `case-koica.jpg` | 노션 업무 시스템 사례 화면 | 16:10 |
 | `case-homepage-01.jpg`, `case-homepage-02.jpg` | 홈페이지 사례 화면 | 16:10 |
 | `case-portfolio-01.jpg`, `case-portfolio-02.jpg` | 포트폴리오 사례 화면 | 16:10 |
