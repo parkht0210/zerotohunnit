@@ -346,6 +346,7 @@
         });
         try {
           await fetch(endpoint, { method: "POST", mode: "no-cors", body: payload });
+          if (typeof gtag === "function") gtag("event", "generate_lead", { lead_category: data.category || "" });
           form.reset();
           msg.textContent = "문의가 접수되었어요. 2영업일 안에 회신드릴게요!"; msg.classList.add("ok");
         } catch {
