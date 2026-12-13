@@ -145,7 +145,7 @@
   if (casesEl) renderCases("all");
 
   /* ---------- Lecture history ---------- */
-  const PAGE = 16;
+  const PAGE = window.matchMedia("(max-width: 620px)").matches ? 6 : 16;
   const historyEl = $("#history");
   const moreBtn = $("#historyMore");
   const countEl = $("#lectureCount");
