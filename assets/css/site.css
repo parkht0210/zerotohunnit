@@ -112,7 +112,7 @@ button{font:inherit;color:inherit}
 .ticker > div{display:inline-block;animation:slide 40s linear infinite}
 .ticker:hover > div{animation-play-state:paused}
 .ticker span{display:inline-block;padding:0 22px}
-.ticker span::after{content:"✦";margin-left:44px;color:var(--lime)}
+.ticker span::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--lime);margin-left:44px;vertical-align:middle}
 @keyframes slide{to{transform:translateX(-50%)}}
 .orgs{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;color:#cfcfd4;font-weight:600}
 
