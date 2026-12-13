@@ -19,7 +19,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/css/site.css?v=20261213r1" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261213r2" />
   <style>
     .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 30px}
     .tabs button{display:flex;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-weight:700;font-size:16px;cursor:pointer;transition:all .2s}
@@ -49,15 +49,7 @@
     .ex ul{display:flex;flex-wrap:wrap;gap:8px}
     .ex li{font-size:14px;padding:7px 12px;border-radius:10px;background:var(--bg3)}
     @media(max-width:900px){.tp{grid-template-columns:1fr}.tp-intro{padding:24px}}
-    .hist-grid{display:grid;grid-template-columns:320px 1fr;gap:28px;align-items:start}
-    .years-box{position:sticky;top:96px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r);padding:26px}
-    .yb-t{font-weight:800;margin-bottom:16px}
-    .yb-n{font-size:12.5px;color:var(--mute);margin-top:14px}
-    .yr{display:grid;grid-template-columns:44px 1fr 46px;gap:10px;align-items:center;margin:10px 0;font-size:14px}
-    .yr span{color:var(--mute)}
-    .yr b{text-align:right;font-size:14px}
-    .yr .track{height:12px;border-radius:999px;background:var(--bg3);overflow:hidden}
-    .yr .track i{display:block;height:100%;width:0;background:var(--lime);border-radius:999px;transition:width 1s cubic-bezier(.2,.7,.2,1)}
+    .hist-grid{max-width:980px}
     .hist-count{font-size:14px;color:var(--mute);margin:-8px 0 10px}
     .history li{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:16px 4px;border-bottom:1px solid var(--line)}
     .history time{color:var(--mute);font-size:14px;font-variant-numeric:tabular-nums}
@@ -65,7 +57,6 @@
     .history small{color:var(--mute);font-size:13.5px}
     .cats{display:flex;gap:4px;flex-wrap:wrap;justify-content:end}
     .cats i{font-style:normal;font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;background:var(--bg3);color:#cfcfd4}
-    @media(max-width:900px){.hist-grid{grid-template-columns:1fr}.years-box{position:static}}
     @media(max-width:560px){.history li{grid-template-columns:60px 1fr}.cats{display:none}}
   </style>
 </head>
@@ -194,11 +185,6 @@
           <div><p class="eyebrow rv">강의 이력</p><h2 class="h2 rv">2021년부터 쌓아온 현장</h2></div>
         </div>
         <div class="hist-grid">
-          <div class="years-box rv">
-            <p class="yb-t">연도별 강의</p>
-            <div id="years"></div>
-            <p class="yb-n">노션 '강의 이력' 기록 기준이에요.</p>
-          </div>
           <div>
             <div class="filter" id="histFilter">
               <button data-f="all">전체</button><button data-f="notion">노션</button><button data-f="ai">AI</button><button data-f="branding">브랜딩</button><button data-f="startup">창업</button><button data-f="career">커리어</button>
@@ -237,6 +223,8 @@
             <li><a href="https://blog.naver.com/hunnnt" target="_blank" rel="noopener">헌트 블로그 ↗</a></li>
             <li><a href="https://www.instagram.com/hunt.record/" target="_blank" rel="noopener">헌트레코드 ↗</a></li>
             <li><a href="https://www.instagram.com/notion_nammae/" target="_blank" rel="noopener">노션남매 ↗</a></li>
+            <li><a href="https://www.instagram.com/notionboy_/" target="_blank" rel="noopener">노션보이 ↗</a></li>
+            <li><a href="https://www.instagram.com/notiongirl_/" target="_blank" rel="noopener">노션걸 ↗</a></li>
             <li><a href="https://www.instagram.com/justdoitclub.official/" target="_blank" rel="noopener">저스트두잇클럽 ↗</a></li>
           </ul>
         </div>
@@ -245,7 +233,7 @@
     </div>
   </footer>
   <a class="to-top" href="#top" aria-label="맨 위로">↑</a>
-  <script src="assets/js/data.js?v=20261213r1"></script>
-  <script src="assets/js/site.js?v=20261213r1"></script>
+  <script src="assets/js/data.js?v=20261213r2"></script>
+  <script src="assets/js/site.js?v=20261213r2"></script>
 </body>
 </html>

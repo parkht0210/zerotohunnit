@@ -19,7 +19,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/css/site.css?v=20261213r1" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261213r2" />
   <style>
     #reviews-sec{scroll-margin-top:68px}
     .about-hero .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center}
@@ -43,7 +43,20 @@
     .career time{font-size:13.5px;color:var(--acc);font-weight:700;font-variant-numeric:tabular-nums}
     .career strong{display:block;font-size:18px;margin:2px 0}
     .career p{color:var(--mute);font-size:14.5px}
-    .press-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+    .vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+    .vid figcaption{margin-top:12px}
+    .vid strong{display:block;font-size:16px;line-height:1.45}
+    .vid small{color:var(--mute)}
+    .yt{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000 center/cover no-repeat;position:relative;cursor:pointer;overflow:hidden;padding:0}
+    .yt::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.25);transition:background .2s}
+    .yt:hover::after{background:rgba(0,0,0,.05)}
+    .yt .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:var(--acc);z-index:1;transition:transform .2s}
+    .yt .play::before{content:"";position:absolute;left:26px;top:20px;border-style:solid;border-width:12px 0 12px 19px;border-color:transparent transparent transparent var(--acc-ink)}
+    .yt:hover .play{transform:scale(1.08)}
+    .vid iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:16px;background:#000}
+    .sub{font-weight:800;margin:44px 0 0;font-size:15px;color:var(--mute)}
+    @media(max-width:820px){.vids{grid-template-columns:1fr}}
+    .press-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:16px}
     .press{display:flex;gap:14px;align-items:center;border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--bg);transition:border-color .2s,transform .2s}
     .press:hover{border-color:var(--acc);transform:translateY(-3px)}
     .press > span{width:44px;height:44px;border-radius:12px;background:var(--bg3);display:grid;place-items:center;color:var(--acc);flex:none}
@@ -129,6 +142,8 @@
       <div class="wrap">
         <p class="eyebrow rv">인터뷰 · 언론</p>
         <h2 class="h2 rv">소개된 이야기</h2>
+        <div class="vids"><figure class="vid rv"><button class="yt" type="button" data-yt="t6ZUIKwZ3mQ" aria-label="내 일을 만들고 지속하는 법 | '노션남매'와 파급효과 1부 영상 재생" style="background-image:url(https://i.ytimg.com/vi/t6ZUIKwZ3mQ/hqdefault.jpg)"><span class="play" aria-hidden="true"></span></button><figcaption><strong>내 일을 만들고 지속하는 법 | '노션남매'와 파급효과 1부</strong><small>파급효과</small></figcaption></figure><figure class="vid rv"><button class="yt" type="button" data-yt="_eQNqKxitCM" aria-label="KOICA-NGO 봉사단원에서 노션 크리에이터로 | 봉구라이브 영상 재생" style="background-image:url(https://i.ytimg.com/vi/_eQNqKxitCM/hqdefault.jpg)"><span class="play" aria-hidden="true"></span></button><figcaption><strong>KOICA-NGO 봉사단원에서 노션 크리에이터로 | 봉구라이브</strong><small>WFK KOICA 해외봉사단</small></figcaption></figure><figure class="vid rv"><button class="yt" type="button" data-yt="FBlFA2dssIw" aria-label="Notion Community Meet-up in DAEGU 2025 영상 재생" style="background-image:url(https://i.ytimg.com/vi/FBlFA2dssIw/hqdefault.jpg)"><span class="play" aria-hidden="true"></span></button><figcaption><strong>Notion Community Meet-up in DAEGU 2025</strong><small>Notion Korea</small></figcaption></figure></div>
+        <p class="sub rv">기사 · 인터뷰</p>
         <div class="press-grid"><a class="press rv" href="https://www.notion.com/ko/blog/interview-ambassador-%ED%97%8C%ED%8A%B8(Hunt)" target="_blank" rel="noopener"><span data-i="link"></span><div><strong>노션 공식 블로그</strong><small>노션 앰버서더 인터뷰 ↗</small></div></a><a class="press rv" href="https://www.etnews.com/20251103000251" target="_blank" rel="noopener"><span data-i="link"></span><div><strong>전자신문</strong><small>기사 보기 ↗</small></div></a><a class="press rv" href="https://www.datanet.co.kr/news/articleView.html?idxno=208191" target="_blank" rel="noopener"><span data-i="link"></span><div><strong>데이터넷</strong><small>기사 보기 ↗</small></div></a><a class="press rv" href="https://topclass.chosun.com/news/articleView.html?idxno=34867" target="_blank" rel="noopener"><span data-i="link"></span><div><strong>톱클래스</strong><small>인터뷰 보기 ↗</small></div></a><a class="press rv" href="https://www.cnbnews.com/news/article.html?no=727204" target="_blank" rel="noopener"><span data-i="link"></span><div><strong>CNB뉴스</strong><small>기사 보기 ↗</small></div></a><a class="press rv" href="https://maily.so/notioninside/posts/e9o0e4jnz8w" target="_blank" rel="noopener"><span data-i="link"></span><div><strong>노션 인사이드</strong><small>뉴스레터 보기 ↗</small></div></a></div>
       </div>
     </section>
@@ -157,6 +172,8 @@
             <li><a href="https://blog.naver.com/hunnnt" target="_blank" rel="noopener">헌트 블로그 ↗</a></li>
             <li><a href="https://www.instagram.com/hunt.record/" target="_blank" rel="noopener">헌트레코드 ↗</a></li>
             <li><a href="https://www.instagram.com/notion_nammae/" target="_blank" rel="noopener">노션남매 ↗</a></li>
+            <li><a href="https://www.instagram.com/notionboy_/" target="_blank" rel="noopener">노션보이 ↗</a></li>
+            <li><a href="https://www.instagram.com/notiongirl_/" target="_blank" rel="noopener">노션걸 ↗</a></li>
             <li><a href="https://www.instagram.com/justdoitclub.official/" target="_blank" rel="noopener">저스트두잇클럽 ↗</a></li>
           </ul>
         </div>
@@ -165,7 +182,7 @@
     </div>
   </footer>
   <a class="to-top" href="#top" aria-label="맨 위로">↑</a>
-  <script src="assets/js/data.js?v=20261213r1"></script>
-  <script src="assets/js/site.js?v=20261213r1"></script>
+  <script src="assets/js/data.js?v=20261213r2"></script>
+  <script src="assets/js/site.js?v=20261213r2"></script>
 </body>
 </html>

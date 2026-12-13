@@ -58,7 +58,8 @@
     statsEl.innerHTML = SITE.stats.map((s) => {
       const n = String(s.num).replace(/,/g, "");
       const plain = /^20\d\d$/.test(n);
-      return `<div class="rv"><b><span class="cnt" data-to="${esc(n)}"${plain ? ' data-plain="1"' : ""}>${esc(s.num)}</span><small>${esc(s.unit)}</small></b><span>${esc(s.label)}</span></div>`;
+      // 2022(연도)처럼 고정된 값은 숫자 애니메이션 없이 그대로 표시
+      return `<div class="rv"><b><span${plain ? "" : ` class="cnt" data-to="${esc(n)}"`}>${esc(s.num)}</span><small>${esc(s.unit)}</small></b><span>${esc(s.label)}</span></div>`;
     }).join("");
   }
   function countUp(el) {
@@ -288,6 +289,16 @@
   $$(".steps, #years, .meter").forEach((el) => io.observe(el));
   watch();
   if (casesEl) renderCases("all");
+
+  /* ---------- 영상 (누르면 그 자리에서 재생) ---------- */
+  $$("[data-yt]").forEach((b) => b.addEventListener("click", () => {
+    const f = document.createElement("iframe");
+    f.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.yt)}?autoplay=1&rel=0`;
+    f.title = b.getAttribute("aria-label") || "영상";
+    f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+    f.allowFullscreen = true;
+    b.replaceWith(f);
+  }));
 
   /* ---------- 문의 폼 ---------- */
   const form = $("#contactForm");
