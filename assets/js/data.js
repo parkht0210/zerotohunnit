@@ -336,18 +336,6 @@ window.CASES = [
     ]
   },
   {
-    type: "homepage",
-    client: "제로투헌잇",
-    title: "비즈니스 소개 홈페이지",
-    desc: "노션 페이지와 HTML 정적 사이트(GitHub Pages) 두 가지 방식으로 회사 홈페이지를 직접 운영하고 있습니다.",
-    tags: ["노션 페이지", "GitHub Pages"],
-    img: "assets/img/case-homepage-02.jpg",
-    qa: [
-      { q: "왜 직접 만들었나요?", a: "고객에게 제안하는 방식을 먼저 직접 써보기 위해서예요." },
-      { q: "무엇을 만들었나요?", a: "노션 페이지 버전과 HTML 정적 사이트(GitHub Pages) 버전 두 가지로 회사 홈페이지를 운영하고 있어요. 지금 보고 계신 이 사이트예요." }
-    ]
-  },
-  {
     type: "portfolio",
     client: "청년·대학생·재직자",
     title: "노션 포트폴리오 템플릿 제작·배포",

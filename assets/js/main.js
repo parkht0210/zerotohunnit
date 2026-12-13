@@ -98,7 +98,7 @@
         </div>
       </article>`).join("") + `
       <a href="#contact" class="case case--next">
-        <div><h4>다음 사례는<br />당신의 팀이 될 수 있어요</h4><span>프로젝트 문의하기 →</span></div>
+        <div><h4>다음 사례는 <br />당신의 팀이 될 수 있어요</h4><span>프로젝트 문의하기 →</span></div>
       </a>`;
     $$(".ph", casesEl).forEach(loadPh);
   }

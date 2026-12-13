@@ -500,3 +500,17 @@ body.is-modal-open { overflow: hidden; }
 }
 .cases-hint { display: none; color: var(--muted); font-size: 13px; margin: -4px 0 14px; }
 @media (max-width: 620px) { .cases-hint { display: block; } }
+
+/* 마지막 줄에 혼자 남는 '다음 사례' 카드는 가로 배너로 */
+@media (min-width: 1001px) { .case--next:nth-child(3n+1) { grid-column: 1 / -1; min-height: 0; padding: 34px 40px; } }
+@media (min-width: 621px) and (max-width: 1000px) { .case--next:nth-child(2n+1) { grid-column: 1 / -1; min-height: 0; padding: 30px 32px; } }
+@media (min-width: 1001px) {
+  .case--next:nth-child(3n+1) > div { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; }
+  .case--next:nth-child(3n+1) h4 { margin-bottom: 0; }
+  .case--next:nth-child(3n+1) h4 br { display: none; }
+}
+@media (min-width: 621px) and (max-width: 1000px) {
+  .case--next:nth-child(2n+1) > div { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: 100%; }
+  .case--next:nth-child(2n+1) h4 { margin-bottom: 0; }
+  .case--next:nth-child(2n+1) h4 br { display: none; }
+}
