@@ -10,6 +10,7 @@ lecture.html          ← 강의 (카테고리 탭 · 강의 이력)
 consulting.html       ← 컨설팅 (서비스 · 진행 과정 · 구축 사례)
 about.html            ← 소개 (대표 · 경력 · 후기 · 인터뷰)
 contact.html          ← 문의하기 (문의 폼 → Make → 노션 '문의 접수 DB', FAQ)
+privacy.html          ← 개인정보처리방침
 404.html              ← 없는 주소로 들어왔을 때 보이는 페이지
 .nojekyll             ← GitHub Pages가 파일을 그대로 쓰도록 하는 빈 파일
 assets/
@@ -17,6 +18,8 @@ assets/
   js/data.js          ← ★ 실적·통계·강의 이력·구축 사례·후기·문의 폼 설정 (자주 수정하는 파일)
   js/site.js          ← 동작 스크립트 (수정할 일 거의 없음)
   img/                ← 이미지 넣는 곳 (아래 목록 참고)
+  files/zerotohunnit-proposal.pdf ← ★ 제안서 (이 이름으로 올리면 '제안서 받기' 버튼이 자동으로 나타나요.
+                        새 버전도 같은 이름으로 덮어쓰면 항상 최신본이 내려받아져요)
 ```
 
 > 예전 한 페이지 주소(`/#contact`, `/#lecture` 등)로 들어오면 새 페이지로 자동 이동해요.

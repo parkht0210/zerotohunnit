@@ -99,13 +99,15 @@
   }
 
   /* ---------- 구축 사례 ---------- */
-  const TYPE = { system: "노션 업무 시스템", homepage: "회사 홈페이지", portfolio: "포트폴리오", ax: "AX·자문" };
+  const TYPE = { system: "AX · 업무 시스템", homepage: "회사 홈페이지", portfolio: "포트폴리오", ax: "AX · 자문" };
+  // 필터: "ax"는 업무 시스템(system)과 AX 자문(ax)을 함께 보여줌
+  const matchType = (f, t) => f === "all" || t === f || (f === "ax" && t === "system");
   const TYPE_LOOK = { system: ["grid", "#e3dcff"], homepage: ["home", "#ffe6d6"], portfolio: ["file", "#e9f9c9"], ax: ["bot", "#dfe9ff"] };
   const casesEl = $("#cases");
   function renderCases(filter = "all") {
     if (!casesEl) return;
     const limit = +casesEl.dataset.limit || 0;
-    let list = (window.CASES || []).map((c, i) => ({ c, i })).filter(({ c }) => filter === "all" || c.type === filter);
+    let list = (window.CASES || []).map((c, i) => ({ c, i })).filter(({ c }) => matchType(filter, c.type));
     if (limit) list = list.slice(0, limit);
     casesEl.innerHTML = list.map(({ c, i }) => {
       const [ic, bg] = TYPE_LOOK[c.type] || ["grid", "#eee"];
@@ -150,7 +152,7 @@
     $("#mClient").textContent = c.client;
     $("#mQa").innerHTML = (c.qa || [{ q: "어떤 프로젝트인가요?", a: c.desc }]).map((x, k) => `<details${k === 0 ? " open" : ""}><summary>${esc(x.q)}</summary><p>${esc(x.a)}</p></details>`).join("");
     $("#mTags").innerHTML = (c.tags || []).map((t) => `<li>${esc(t)}</li>`).join("");
-    const cat = { system: "컨설팅 - 노션 업무 시스템", homepage: "컨설팅 - 회사 홈페이지", portfolio: "컨설팅 - 포트폴리오", ax: "컨설팅 - AI 업무 환경(AX) 세팅" }[c.type];
+    const cat = { system: "컨설팅 - AX 구축(업무 시스템·AI)", homepage: "컨설팅 - 회사 홈페이지", portfolio: "컨설팅 - 포트폴리오", ax: "컨설팅 - AX 구축(업무 시스템·AI)" }[c.type];
     $("#mCta").href = `contact.html${cat ? "?cat=" + encodeURIComponent(cat) : ""}`;
     const shot = $("#mShot"); shot.className = "shot"; shot.style.backgroundImage = ""; loadShot(shot, c.img);
     lastFocus = document.activeElement;
@@ -289,6 +291,16 @@
   $$(".steps, #years, .meter").forEach((el) => io.observe(el));
   watch();
   if (casesEl) renderCases("all");
+
+  /* ---------- 제안서 받기 버튼 ----------
+     assets/files/zerotohunnit-proposal.pdf 파일이 있을 때만 버튼이 보여요.
+     제안서가 바뀌면 같은 파일 이름으로 덮어쓰면 항상 최신본이 내려받아져요. */
+  const propBtns = $$("[data-proposal]");
+  if (propBtns.length) {
+    fetch(propBtns[0].getAttribute("href"), { method: "HEAD", cache: "no-store" })
+      .then((r) => { if (!r.ok) return; propBtns.forEach((b) => { b.hidden = false; }); $$("[data-proposal-box]").forEach((b) => { b.hidden = false; }); })
+      .catch(() => {});
+  }
 
   /* ---------- 영상 (누르면 그 자리에서 재생) ---------- */
   $$("[data-yt]").forEach((b) => b.addEventListener("click", () => {

@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>문의하기 | 제로투헌잇 ZERO to HUNNIT</title>
-  <meta name="description" content="강의·워크숍, 노션 업무 시스템, 회사 홈페이지, 포트폴리오, AI 업무 환경(AX) 세팅 문의. 2영업일 안에 회신드립니다." />
+  <meta name="description" content="강의·워크숍, AX 구축(업무 시스템·AI), 회사 홈페이지, 포트폴리오 문의. 2영업일 안에 회신드립니다." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="문의하기 | 제로투헌잇 ZERO to HUNNIT" />
-  <meta property="og:description" content="강의·워크숍, 노션 업무 시스템, 회사 홈페이지, 포트폴리오, AI 업무 환경(AX) 세팅 문의. 2영업일 안에 회신드립니다." />
+  <meta property="og:description" content="강의·워크숍, AX 구축(업무 시스템·AI), 회사 홈페이지, 포트폴리오 문의. 2영업일 안에 회신드립니다." />
   <meta property="og:image" content="https://parkht0210.github.io/zerotohunnit/assets/img/og-image.jpg" />
   <meta property="og:url" content="https://parkht0210.github.io/zerotohunnit/contact.html" />
   <meta property="og:site_name" content="제로투헌잇 ZERO to HUNNIT" />
@@ -19,7 +19,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/css/site.css?v=20261213r3" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261213r4" />
   <style>
     .contact-sec{padding-top:80px}
     .cgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
@@ -85,9 +85,13 @@
           <p class="lead">아직 정리되지 않은 생각이어도 괜찮아요. 필수 항목만 적어도 충분하고, 2영업일 안에 회신드려요.</p>
           <ol class="cflow">
             <li data-i="chat"><div><strong>문의 남기기</strong><span>2~3분이면 끝나요</span></div></li>
-            <li data-i="mail"><div><strong>2영업일 안에 회신</strong><span>필요하면 짧은 통화로 정리해요</span></div></li>
+            <li data-i="mail"><div><strong>2영업일 안에 회신</strong><span>메일로 먼저 내용을 정리해 드려요</span></div></li>
             <li data-i="file"><div><strong>제안 · 견적 안내</strong><span>범위가 정해지면 일정과 함께</span></div></li>
           </ol>
+          <div class="propbox" data-proposal-box hidden>
+            <p>결재·검토용 자료가 필요하신가요?</p>
+            <a class="btn btn--acc" data-proposal href="assets/files/zerotohunnit-proposal.pdf" target="_blank" rel="noopener" hidden>제안서 받기 (PDF) ↓</a>
+          </div>
           <div class="mailbox">
             <p>메일로 바로 보내셔도 돼요</p>
             <a href="mailto:parkht0210@gmail.com?subject=%5B%EC%A0%9C%EB%A1%9C%ED%88%AC%ED%97%8C%EC%9E%87%20%EB%AC%B8%EC%9D%98%5D">parkht0210@gmail.com</a>
@@ -110,7 +114,7 @@
                 <option>강의 - 노션</option><option>강의 - AI</option><option>강의 - 브랜딩</option><option>강의 - 창업</option><option>강의 - 커리어</option>
               </optgroup>
               <optgroup label="구축 · 컨설팅">
-                <option>컨설팅 - 노션 업무 시스템</option><option>컨설팅 - 회사 홈페이지</option><option>컨설팅 - 포트폴리오</option><option>컨설팅 - AI 업무 환경(AX) 세팅</option>
+                <option>컨설팅 - AX 구축(업무 시스템·AI)</option><option>컨설팅 - 회사 홈페이지</option><option>컨설팅 - 포트폴리오</option>
               </optgroup>
               <option>아직 미정</option>
             </select>
@@ -122,7 +126,7 @@
           <label><span>예산 범위</span><input type="text" name="budget" placeholder="선택 사항" /></label>
           <label><span>문의 내용 <em>*</em></span><textarea name="message" rows="5" required placeholder="현재의 어려움과 원하는 결과를 자유롭게 적어주세요."></textarea></label>
           <div class="hp" aria-hidden="true"><label>웹사이트<input type="text" name="website" tabindex="-1" autocomplete="off" /></label></div>
-          <label class="agree"><input type="checkbox" name="agree" required /><span>문의 회신을 위한 개인정보(이름, 소속, 이메일, 연락처) 수집·이용에 동의합니다. 수집된 정보는 상담 목적으로만 사용되며 상담 종료 후 파기됩니다.</span></label>
+          <label class="agree"><input type="checkbox" name="agree" required /><span>문의 회신을 위한 개인정보(이름, 소속, 이메일, 연락처) 수집·이용에 동의합니다. 수집된 정보는 상담 목적으로만 사용되며 상담 종료 후 파기됩니다. <a href="privacy.html" target="_blank" style="text-decoration:underline">개인정보처리방침</a></span></label>
           <button type="submit" class="btn btn--lime btn--block">문의 보내기 →</button>
           <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
         </form>
@@ -143,7 +147,7 @@
         <div>
           <a class="logo" href="index.html"><b>0→100</b>ZERO to HUNNIT</a>
           <p>가능성에서 실행으로, 당신의 다음 단계를 함께 만듭니다.</p>
-          <p style="margin-top:10px">제로투헌잇 · 대표 박현태 · parkht0210@gmail.com</p>
+          <p class="biz">상호 제로투헌잇 · 대표 박현태 · 사업자등록번호 827-26-02077<br />이메일 parkht0210@gmail.com · 전자세금계산서 발행 가능</p>
         </div>
         <div>
           <h4>둘러보기</h4>
@@ -161,11 +165,11 @@
           </ul>
         </div>
       </div>
-      <div class="copy"><span>© 2026 ZERO to HUNNIT. All rights reserved.</span><span>제로투헌잇 헌트</span></div>
+      <div class="copy"><span>© 2026 ZERO to HUNNIT. All rights reserved.</span><a href="privacy.html"><b>개인정보처리방침</b></a></div>
     </div>
   </footer>
   <a class="to-top" href="#top" aria-label="맨 위로">↑</a>
-  <script src="assets/js/data.js?v=20261213r3"></script>
-  <script src="assets/js/site.js?v=20261213r3"></script>
+  <script src="assets/js/data.js?v=20261213r4"></script>
+  <script src="assets/js/site.js?v=20261213r4"></script>
 </body>
 </html>

@@ -219,3 +219,12 @@ button{font:inherit;color:inherit}
 .to-top{position:fixed;right:20px;bottom:20px;z-index:40;width:48px;height:48px;border-radius:50%;background:var(--lime);color:var(--lime-ink);display:grid;place-items:center;font-weight:900;font-size:18px;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s}
 .to-top.show{opacity:1;pointer-events:auto;transform:none}
 body.lock{overflow:hidden}
+
+/* 제안서 버튼 · 사업자 정보 */
+.btn--line{border-color:currentColor;background:transparent}
+.btn--line:hover{border-color:currentColor;background:rgba(0,0,0,.06)}
+.foot .biz{margin-top:12px;line-height:1.75}
+.foot .copy a b{font-weight:800;color:var(--ink)}
+.propbox{border-radius:16px;border:1px solid var(--line);background:var(--bg2);padding:18px 20px;margin-bottom:12px}
+.propbox p{font-size:14px;font-weight:700;color:var(--mute);margin-bottom:10px}
+.propbox .btn{width:100%}

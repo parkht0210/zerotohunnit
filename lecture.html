@@ -19,7 +19,7 @@
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-  <link rel="stylesheet" href="assets/css/site.css?v=20261213r3" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20261213r4" />
   <style>
     .tabs{display:flex;flex-wrap:wrap;gap:10px;margin:36px 0 30px}
     .tabs button{display:flex;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:999px;border:1px solid var(--line);background:var(--bg2);font-weight:700;font-size:16px;cursor:pointer;transition:all .2s}
@@ -82,6 +82,7 @@
         <p class="eyebrow">강의 · 워크숍</p>
         <h1 class="h1">듣고 끝나지 않고,<br />결과물이 남는 강의</h1>
         <p class="lead">대상과 수준에 맞춰 커리큘럼 비중을 조정해요. 모든 과정은 1인 1노트북 실습으로 진행합니다.</p>
+        <div class="btns" style="margin-top:26px"><a class="btn btn--dark" href="contact.html?cat=강의 - 노션">강의 문의하기 →</a><a class="btn btn--line" data-proposal href="assets/files/zerotohunnit-proposal.pdf" target="_blank" rel="noopener" hidden>제안서 받기 (PDF) ↓</a></div>
         <ul class="facts">
           <li data-i="laptop">1인 1노트북 실습</li>
           <li data-i="clock">2시간 특강 ~ 다회차 과정</li>
@@ -94,7 +95,7 @@
       <div class="wrap">
         <p class="eyebrow rv">강의 카테고리</p>
         <h2 class="h2 rv">어떤 주제가 필요하세요?</h2>
-        <div class="tabs rv" role="tablist" aria-label="강의 카테고리"><button role="tab" id="tab-notion" data-tab="l-notion" aria-controls="l-notion" aria-selected="true" tabindex="0" data-i="book">노션<em data-catcount="notion"></em></button><button role="tab" id="tab-ai" data-tab="l-ai" aria-controls="l-ai" aria-selected="false" tabindex="-1" data-i="spark">AI<em data-catcount="ai"></em></button><button role="tab" id="tab-branding" data-tab="l-branding" aria-controls="l-branding" aria-selected="false" tabindex="-1" data-i="pen">브랜딩<em data-catcount="branding"></em></button><button role="tab" id="tab-startup" data-tab="l-startup" aria-controls="l-startup" aria-selected="false" tabindex="-1" data-i="rocket">창업<em data-catcount="startup"></em></button><button role="tab" id="tab-career" data-tab="l-career" aria-controls="l-career" aria-selected="false" tabindex="-1" data-i="user">커리어<em data-catcount="career"></em></button></div>
+        <div class="tabs rv" role="tablist" aria-label="강의 카테고리"><button role="tab" id="tab-notion" data-tab="l-notion" aria-controls="l-notion" aria-selected="true" tabindex="0" data-i="book">노션</button><button role="tab" id="tab-ai" data-tab="l-ai" aria-controls="l-ai" aria-selected="false" tabindex="-1" data-i="spark">AI</button><button role="tab" id="tab-branding" data-tab="l-branding" aria-controls="l-branding" aria-selected="false" tabindex="-1" data-i="pen">브랜딩</button><button role="tab" id="tab-startup" data-tab="l-startup" aria-controls="l-startup" aria-selected="false" tabindex="-1" data-i="rocket">창업</button><button role="tab" id="tab-career" data-tab="l-career" aria-controls="l-career" aria-selected="false" tabindex="-1" data-i="user">커리어</button></div>
         
         <div class="tp" role="tabpanel" id="l-notion" aria-labelledby="tab-notion">
           <div class="tp-intro">
@@ -189,7 +190,7 @@
             <div class="filter" id="histFilter">
               <button data-f="all">전체</button><button data-f="notion">노션</button><button data-f="ai">AI</button><button data-f="branding">브랜딩</button><button data-f="startup">창업</button><button data-f="career">커리어</button>
             </div>
-            <p class="hist-count">최근순 · <span id="histCount"></span></p>
+            <p class="hist-count">최근 강의부터 보여드려요</p>
             <ul class="history" id="history"></ul>
             <div class="center"><button class="btn" id="histMore">더보기</button></div>
           </div>
@@ -211,7 +212,7 @@
         <div>
           <a class="logo" href="index.html"><b>0→100</b>ZERO to HUNNIT</a>
           <p>가능성에서 실행으로, 당신의 다음 단계를 함께 만듭니다.</p>
-          <p style="margin-top:10px">제로투헌잇 · 대표 박현태 · parkht0210@gmail.com</p>
+          <p class="biz">상호 제로투헌잇 · 대표 박현태 · 사업자등록번호 827-26-02077<br />이메일 parkht0210@gmail.com · 전자세금계산서 발행 가능</p>
         </div>
         <div>
           <h4>둘러보기</h4>
@@ -229,11 +230,11 @@
           </ul>
         </div>
       </div>
-      <div class="copy"><span>© 2026 ZERO to HUNNIT. All rights reserved.</span><span>제로투헌잇 헌트</span></div>
+      <div class="copy"><span>© 2026 ZERO to HUNNIT. All rights reserved.</span><a href="privacy.html"><b>개인정보처리방침</b></a></div>
     </div>
   </footer>
   <a class="to-top" href="#top" aria-label="맨 위로">↑</a>
-  <script src="assets/js/data.js?v=20261213r3"></script>
-  <script src="assets/js/site.js?v=20261213r3"></script>
+  <script src="assets/js/data.js?v=20261213r4"></script>
+  <script src="assets/js/site.js?v=20261213r4"></script>
 </body>
 </html>
