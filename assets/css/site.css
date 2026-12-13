@@ -228,3 +228,16 @@ body.lock{overflow:hidden}
 .propbox{border-radius:16px;border:1px solid var(--line);background:var(--bg2);padding:18px 20px;margin-bottom:12px}
 .propbox p{font-size:14px;font-weight:700;color:var(--mute);margin-bottom:10px}
 .propbox .btn{width:100%}
+/* FAQ (공용) */
+.faq{margin-top:32px}
+.faq details{border-top:1px solid var(--line)}
+.faq details:last-child{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:700;font-size:17px;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--acc);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq p{color:#cfcfd4;padding:0 0 22px}
+/* 강의 이력 전체 페이지 */
+.yr-block{margin-top:44px}
+.yr-block h2{font-size:22px;font-weight:800;margin-bottom:6px}
+.hist-link{display:inline-block;margin-top:18px;color:var(--acc);font-weight:700}

@@ -1,0 +1,22 @@
+# 제로투헌잇 (ZERO to HUNNIT)
+
+> 제로투헌잇은 노션 글로벌 앰버서더 헌트(박현태)가 운영하는 교육·컨설팅 회사입니다. 기업·공공기관·대학을 대상으로 노션과 생성형 AI(ChatGPT·Claude) 실습형 강의를 하고, 팀의 업무를 노션 업무 시스템과 AI로 정리하는 AX 구축, 직접 수정할 수 있는 회사 홈페이지·포트폴리오 제작을 진행합니다.
+
+- 상호: 제로투헌잇 (ZERO to HUNNIT), 대표 박현태(헌트), 사업자등록번호 827-26-02077, 2026년 4월 개업
+- 대표 경력: Notion 글로벌 앰버서더(2022~), '노션남매' 대표, 국제개발협력(ODA) 7년(KOICA 동티모르 사무소 등), 저스트두잇클럽 대표
+- 강의 실적: 2021년부터 노션·AI·브랜딩·창업·커리어 강의 223건(250회 이상), 누적 교육 참여 10,000여 명
+- 주요 출강 기관: 한국국제협력단(KOICA), 한국언론진흥재단, 한국무역협회, 부산디자인진흥원, 국립부경대학교, 제주대학교, 경북대학교, 경희대학교, 한국외국어대학교, 광운대학교, 부산경영자총협회, 경남테크노파크, 부산정보산업진흥원, 청년창업사관학교, KT&G 상상마당, 경상북도교육청연수원, 대구광역시청년센터, 제주더큰내일센터, 부산콘텐츠코리아랩, 남북하나재단, 클래스101, KIDC
+- 진행 지역: 전국 출강, 온라인(Zoom 등) 가능
+- 문의: parkht0210@gmail.com / https://zerotohunnit.com/contact.html (2영업일 안에 회신)
+
+## 서비스
+- [강의 · 워크숍](https://zerotohunnit.com/lecture.html): 노션 업무 관리, 생성형 AI 업무 활용(ChatGPT·Claude·노션 AI), 퍼스널 브랜딩, 창업 운영, 커리어 포트폴리오. 2시간 특강~1일 4시간~다회차, 1인 1노트북 실습형.
+- [AX 구축 · 업무 시스템 + AI](https://zerotohunnit.com/consulting.html#svc-ax): 업무 진단, 노션 업무 시스템 설계, Claude·ChatGPT 세팅, 노션·캘린더·메일 연동(MCP) 자동화, 임직원 교육과 운영 가이드.
+- [회사 홈페이지 제작](https://zerotohunnit.com/consulting.html#svc-homepage): 노션 사이트·OOPY·GitHub Pages, 도메인 연결, 편집 가이드와 화상 인계.
+- [포트폴리오 제작](https://zerotohunnit.com/consulting.html): 개인·강사·프리랜서·팀 노션 포트폴리오.
+
+## 더 보기
+- [대표 소개 · 후기 · 언론](https://zerotohunnit.com/about.html)
+- [강의 이력 전체](https://zerotohunnit.com/lecture-history.html)
+- [문의하기 · 자주 묻는 질문](https://zerotohunnit.com/contact.html)
+- [강의 제안서 PDF](https://zerotohunnit.com/assets/files/zerotohunnit-proposal.pdf)
