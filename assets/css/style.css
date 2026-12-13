@@ -460,3 +460,14 @@ body.is-modal-open { overflow: hidden; }
   .hero { padding-bottom: 28px; }
   #about { padding-top: 48px; }
 }
+
+
+/* ==========================================================
+   2026.12 리뉴얼: 사진 없는 칸 숨김 · 컨설팅 4개 카드
+   ========================================================== */
+.ph.is-missing { display: none; }
+.modal__body:has(.ph.is-missing) { grid-template-columns: 1fr; }
+.modal__body:has(.ph.is-missing) .modal__media { display: none; }
+.gallery[hidden], #galleryTitle[hidden] { display: none; }
+.svc-grid { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 760px) { .svc-grid { grid-template-columns: 1fr; } }

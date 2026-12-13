@@ -59,17 +59,28 @@
   fillMarquee($("#orgs"), window.ORGS);
 
   /* ---------- Image placeholders ---------- */
+  // 강의 현장 사진이 하나도 없으면 영역 전체를 숨김
+  function hideEmptyGallery() {
+    const g = $("#gallery");
+    if (!g) return;
+    const all = $$(".ph", g);
+    if (all.length && all.every((x) => x.classList.contains("is-missing"))) {
+      g.hidden = true;
+      const t = $("#galleryTitle"); if (t) t.hidden = true;
+    }
+  }
   function loadPh(el) {
     const src = el.dataset.img;
     if (!src) return;
     el.dataset.label = src.split("/").pop();
     const img = new Image();
-    img.onload = () => { el.style.backgroundImage = `url("${src}")`; el.classList.add("is-loaded"); };
+    img.onload = () => { el.style.backgroundImage = `url("${src}")`; el.classList.add("is-loaded"); el.classList.remove("is-missing"); };
+    img.onerror = () => { el.classList.add("is-missing"); hideEmptyGallery(); };
     img.src = src;
   }
 
   /* ---------- Consulting cases ---------- */
-  const TYPE_LABEL = { system: "노션 업무 시스템", homepage: "회사 홈페이지", portfolio: "포트폴리오" };
+  const TYPE_LABEL = { system: "노션 업무 시스템", homepage: "회사 홈페이지", portfolio: "포트폴리오", ax: "AX·자문" };
   const casesEl = $("#cases");
   function renderCases(filter) {
     const all = window.CASES || [];
@@ -147,7 +158,6 @@
         <time>${esc(l.d)}</time>
         <div><strong>${esc(l.t)}</strong>${l.o ? `<small>${esc(l.o)}</small>` : ""}</div>
       </li>`).join("");
-    countEl.textContent = `${list.length}건 표시`;
     moreBtn.hidden = list.length <= PAGE;
     moreBtn.textContent = shown >= list.length ? "접기" : `더보기 (${list.length - shown}건)`;
   }
