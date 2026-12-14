@@ -204,6 +204,8 @@ button{font:inherit;color:inherit}
 .endcard h2{font-size:clamp(28px,4.4vw,52px);line-height:1.15;letter-spacing:-.035em}
 .endcard p{margin-top:14px;font-weight:600;opacity:.75}
 .endcard .btn{background:var(--acc-ink);color:var(--acc);border-color:var(--acc-ink);min-height:58px;font-size:17px}
+.endcard--lime{background:var(--lime);color:var(--lime-ink)}
+.endcard--lime .btn{background:var(--lime-ink);color:var(--lime);border-color:var(--lime-ink)}
 @media(max-width:700px){.endcard{grid-template-columns:1fr}}
 
 /* ---------- 푸터 ---------- */
