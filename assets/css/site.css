@@ -249,8 +249,8 @@ body.lock{overflow:hidden}
 .case .thumb--duo .shot{filter:grayscale(1) contrast(1.08);transition:filter .45s}
 .case .thumb--dim .shot{filter:grayscale(1) contrast(1.1) brightness(.62)}
 .case .thumb--duo::before,.case .thumb--duo::after{content:"";position:absolute;inset:0;pointer-events:none;transition:opacity .45s}
-.case .thumb--duo::before{background:#26222f;mix-blend-mode:lighten}
-.case .thumb--duo::after{background:#d6cff0;mix-blend-mode:multiply}
+.case .thumb--duo::before{background:#1c1240;mix-blend-mode:lighten}
+.case .thumb--duo::after{background:#b7a4ff;mix-blend-mode:multiply}
 .case:hover .thumb--duo .shot,.case:focus-visible .thumb--duo .shot{filter:none}
 .case:hover .thumb--duo::before,.case:hover .thumb--duo::after,.case:focus-visible .thumb--duo::before,.case:focus-visible .thumb--duo::after{opacity:0}
 .case .tag{position:absolute;left:16px;bottom:16px;z-index:2;background:var(--lime);color:var(--lime-ink);font-size:13px;font-weight:800;padding:7px 13px;border-radius:999px;letter-spacing:-.01em}
