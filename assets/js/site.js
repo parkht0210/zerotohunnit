@@ -112,7 +112,7 @@
     casesEl.innerHTML = list.map(({ c, i }) => {
       const [ic, bg] = TYPE_LOOK[c.type] || ["grid", "#eee"];
       return `<button class="case rv" type="button" data-case="${i}" aria-label="${esc(c.title)} 자세히 보기">
-        <div class="shot" style="background-color:${bg}" data-img="${esc(c.img || "")}"><span class="ico">${svg(ic)}</span></div>
+        <div class="thumb${c.img ? " thumb--duo" : ""}${c.dim ? " thumb--dim" : ""}"><div class="shot" style="background-color:${bg}" data-img="${esc(c.img || "")}"><span class="ico">${svg(ic)}</span></div>${c.img && c.label ? `<span class="tag">${esc(c.label)}</span>` : ""}</div>
         <div class="body"><span class="k">${esc(TYPE[c.type] || "")}</span><h4>${esc(c.title)}</h4><span class="client">${esc(c.client)}</span><p>${esc(c.desc)}</p><span class="go">자세히 보기 →</span></div>
       </button>`;
     }).join("");
