@@ -254,3 +254,6 @@ body.lock{overflow:hidden}
 .case:hover .thumb--duo .shot,.case:focus-visible .thumb--duo .shot{filter:none}
 .case:hover .thumb--duo::before,.case:hover .thumb--duo::after,.case:focus-visible .thumb--duo::before,.case:focus-visible .thumb--duo::after{opacity:0}
 .case .tag{position:absolute;left:16px;bottom:16px;z-index:2;background:var(--lime);color:var(--lime-ink);font-size:13px;font-weight:800;padding:7px 13px;border-radius:999px;letter-spacing:-.01em}
+.logo img{display:block;height:17px;width:auto}
+.foot .logo img{height:22px}
+@media(max-width:700px){.logo img{height:14px}}
